@@ -1,10 +1,10 @@
 certifi==2026.10.18
-cffi==1.15.1
+cffi==2.1.1
 charset-normalizer==2.1.1
 cryptography==42.0.2
 idna==3.15
 oauthlib==4.0.1
-pycparser==2.21
+pycparser==3.12
 PyJWT==2.15.0
 PyYAML==6.0.1
 requests==2.33.0
